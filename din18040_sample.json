@@ -1,0 +1,765 @@
+{
+  "source_file": "din18040_sample.pdf",
+  "rules": [
+    {
+      "object": "verkehrsfläche",
+      "attribute": "höhe",
+      "operator": ">=",
+      "value": 220.0,
+      "unit": "cm",
+      "condition": "ausgenommen türen, durchgänge und lichte treppendurchgangshöhen",
+      "source": "DIN 18040",
+      "description": "Zur Verkehrssicherheit auch für großwüchsige Menschen darf die nutzbare Höhe über Verkehrsflächen 220 cm nicht unterschreiten, ausgenommen sind Türen (siehe Tabelle 1), Durchgänge und lichte Treppendurchgangshöhen."
+    },
+    {
+      "object": "gehweg",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Ausreichend ist eine Breite von mindestens 150 cm"
+    },
+    {
+      "object": "gehweg",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 180.0,
+      "unit": "cm",
+      "condition": "nach höchstens 15 m Länge",
+      "source": "DIN 18040",
+      "description": "nach höchstens 15 m Länge eine Fläche von mindestens 180 cm × 180 cm zur Begegnung von Personen mit Rollstühlen oder Gehhilfen"
+    },
+    {
+      "object": "gehweg",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 180.0,
+      "unit": "cm",
+      "condition": "nach höchstens 15 m Länge",
+      "source": "DIN 18040",
+      "description": "nach höchstens 15 m Länge eine Fläche von mindestens 180 cm × 180 cm zur Begegnung von Personen mit Rollstühlen oder Gehhilfen"
+    },
+    {
+      "object": "gehweg",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 120.0,
+      "unit": "cm",
+      "condition": "bei gehweglänge bis 6 m ohne richtungsänderung; am anfang und am ende eine wendemöglichkeit gegeben",
+      "source": "DIN 18040",
+      "description": "Für Gehwege bis 6 m ohne Richtungsänderung ist auch die Wegbreite von 120 cm möglich, soweit am Anfang und am Ende eine Wendemöglichkeit gegeben ist."
+    },
+    {
+      "object": "gehweg",
+      "attribute": "querneigung",
+      "operator": "<=",
+      "value": 2.5,
+      "unit": "%",
+      "condition": "wenn aus topografischen Gründen oder zur Abführung von Oberflächenwasser ein Gefälle erforderlich ist",
+      "source": "DIN 18040",
+      "description": "Ist aus topografischen Gründen oder zur Abführung von Oberflächenwasser ein Gefälle erforderlich, dürfen sie keine größere Querneigung als 2,5 % haben."
+    },
+    {
+      "object": "gehweg",
+      "attribute": "längsneigung",
+      "operator": "<=",
+      "value": 3.0,
+      "unit": "%",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Die Längsneigung darf grundsätzlich 3 % nicht überschreiten."
+    },
+    {
+      "object": "gehweg",
+      "attribute": "längsneigung",
+      "operator": "<=",
+      "value": 6.0,
+      "unit": "%",
+      "condition": "wenn in Abständen von höchstens 10 m Zwischenpodeste mit einem Längsgefälle von höchstens 3 % angeordnet werden",
+      "source": "DIN 18040",
+      "description": "Sie darf bis zu 6 % betragen, wenn in Abständen von höchstens 10 m Zwischenpodeste mit einem Längsgefälle von höchstens 3 % angeordnet werden."
+    },
+    {
+      "object": "zwischenpodest",
+      "attribute": "abstand",
+      "operator": "<=",
+      "value": 10.0,
+      "unit": "m",
+      "condition": "wenn Zwischenpodeste angeordnet werden",
+      "source": "DIN 18040",
+      "description": "wenn in Abständen von höchstens 10 m Zwischenpodeste ... angeordnet werden."
+    },
+    {
+      "object": "zwischenpodest",
+      "attribute": "längsgefälle",
+      "operator": "<=",
+      "value": 3.0,
+      "unit": "%",
+      "condition": "wenn Zwischenpodeste angeordnet werden",
+      "source": "DIN 18040",
+      "description": "Zwischenpodeste mit einem Längsgefälle von höchstens 3 %"
+    },
+    {
+      "object": "rasenkantenstein",
+      "attribute": "höhe",
+      "operator": ">=",
+      "value": 3.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Gehwegbegrenzungen sind so zu gestalten, dass sie mit dem Blindenstock leicht und sicher wahrgenommen werden können (z. B. mit Rasenkantensteinen von mindestens 3 cm Höhe ..."
+    },
+    {
+      "object": "bordstein",
+      "attribute": "höhe",
+      "operator": ">=",
+      "value": 3.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "... oder mit Bordsteinen von mindestens 3 cm Höhe, die eine deutliche Kante aufweisen)."
+    },
+    {
+      "object": "pkw-stellplatz",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 350.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Sie müssen mindestens 350 cm breit ... sein."
+    },
+    {
+      "object": "pkw-stellplatz",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 500.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Sie müssen ... mindestens 500 cm lang sein."
+    },
+    {
+      "object": "kleinbus-stellplatz",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 350.0,
+      "unit": "cm",
+      "condition": "wenn zusätzlich vorgesehen",
+      "source": "DIN 18040",
+      "description": "Wird zusätzlich ein Stellplatz für einen Kleinbus vorgesehen, muss dieser mindestens 350 cm breit sein."
+    },
+    {
+      "object": "kleinbus-stellplatz",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 750.0,
+      "unit": "cm",
+      "condition": "wenn zusätzlich vorgesehen",
+      "source": "DIN 18040",
+      "description": "Wird zusätzlich ein Stellplatz für einen Kleinbus vorgesehen, muss dieser mindestens 750 cm lang sein."
+    },
+    {
+      "object": "kleinbus-stellplatz",
+      "attribute": "höhe",
+      "operator": ">=",
+      "value": 250.0,
+      "unit": "cm",
+      "condition": "wenn zusätzlich vorgesehen",
+      "source": "DIN 18040",
+      "description": "Wird zusätzlich ein Stellplatz für einen Kleinbus vorgesehen, muss dieser eine nutzbare Mindesthöhe von 250 cm aufweisen."
+    },
+    {
+      "object": "erschließungsfläche",
+      "attribute": "neigung",
+      "operator": "<=",
+      "value": 3.0,
+      "unit": "%",
+      "condition": "unmittelbar an den eingängen",
+      "source": "DIN 18040",
+      "description": "Erschließungsflächen unmittelbar an den Eingängen nicht stärker als 3 % geneigt sind, andernfalls sind Rampen oder Aufzüge vorzusehen;"
+    },
+    {
+      "object": "erschließungsfläche",
+      "attribute": "längsneigung",
+      "operator": "<=",
+      "value": 4.0,
+      "unit": "%",
+      "condition": "bei einer Länge der Erschließungsfläche bis zu 10 m",
+      "source": "DIN 18040",
+      "description": "bei einer Länge der Erschließungsfläche bis zu 10 m ist auch eine Längsneigung bis zu 4 % möglich;"
+    },
+    {
+      "object": "flur",
+      "attribute": "neigung",
+      "operator": "<=",
+      "value": 3.0,
+      "unit": "%",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Flure und sonstige Verkehrsflächen dürfen nicht stärker als 3 % geneigt sein, andernfalls sind Rampen oder Aufzüge vorzusehen."
+    },
+    {
+      "object": "flur",
+      "attribute": "längsneigung",
+      "operator": "<=",
+      "value": 4.0,
+      "unit": "%",
+      "condition": "bei einer Länge des flures bis zu 10 m",
+      "source": "DIN 18040",
+      "description": "Bei einer Länge des Flures bzw. der Verkehrsfläche bis zu 10 m ist auch eine Längsneigung bis zu 4 % möglich."
+    },
+    {
+      "object": "flur und sonstige verkehrsfläche",
+      "attribute": null,
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "von mindestens 150 cm;"
+    },
+    {
+      "object": "flur und sonstige verkehrsfläche",
+      "attribute": null,
+      "operator": ">=",
+      "value": 90.0,
+      "unit": "cm",
+      "condition": "in durchgängen",
+      "source": "DIN 18040",
+      "description": "in Durchgängen von mindestens 90 cm;"
+    },
+    {
+      "object": "flur",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 180.0,
+      "unit": "cm",
+      "condition": "nach höchstens 15 m flurlänge zur begegnung von personen mit rollstühlen oder gehhilfen",
+      "source": "DIN 18040",
+      "description": "von mindestens 180 cm und mindestens 180 cm Länge nach höchstens 15 m Flurlänge zur Begegnung von Personen mit Rollstühlen oder Gehhilfen ;"
+    },
+    {
+      "object": "flur",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 180.0,
+      "unit": "cm",
+      "condition": "nach höchstens 15 m flurlänge zur begegnung von personen mit rollstühlen oder gehhilfen",
+      "source": "DIN 18040",
+      "description": "von mindestens 180 cm und mindestens 180 cm Länge nach höchstens 15 m Flurlänge zur Begegnung von Personen mit Rollstühlen oder Gehhilfen ;"
+    },
+    {
+      "object": "flur",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 120.0,
+      "unit": "cm",
+      "condition": "wenn keine richtungsänderung erforderlich ist und davor und danach eine wendemöglichkeit gegeben ist",
+      "source": "DIN 18040",
+      "description": "von mindestens 120 cm und höchstens 6 m Länge, wenn keine Richtungsänderung erforderlich ist und davor und danach eine Wendemöglichkeit gegeben ist,"
+    },
+    {
+      "object": "flur",
+      "attribute": "länge",
+      "operator": "<=",
+      "value": 600.0,
+      "unit": "cm",
+      "condition": "wenn keine richtungsänderung erforderlich ist und davor und danach eine wendemöglichkeit gegeben ist",
+      "source": "DIN 18040",
+      "description": "von mindestens 120 cm und höchstens 6 m Länge, wenn keine Richtungsänderung erforderlich ist und davor und danach eine Wendemöglichkeit gegeben ist,"
+    },
+    {
+      "object": "unterer türanschlag",
+      "attribute": "höhe",
+      "operator": "<=",
+      "value": 2.0,
+      "unit": "cm",
+      "condition": "wenn technisch unabdingbar",
+      "source": "DIN 18040",
+      "description": "Sind sie technisch unabdingbar, dürfen sie nicht höher als 2 cm sein."
+    },
+    {
+      "object": "tür",
+      "attribute": "lichte breite",
+      "operator": ">=",
+      "value": 90.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Durchgang: lichte Breite ≥ 90"
+    },
+    {
+      "object": "tür",
+      "attribute": "lichte höhe über off",
+      "operator": ">=",
+      "value": 205.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "lichte Höhe über OFF ≥ 205"
+    },
+    {
+      "object": "leibung",
+      "attribute": "tiefe",
+      "operator": "<=",
+      "value": 26.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Leibung: Tiefe ≤ 26"
+    },
+    {
+      "object": "drücker",
+      "attribute": "abstand zu bauteilen, ausrüstungs- und ausstattungselementen",
+      "operator": ">=",
+      "value": 50.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Drücker, Griff: Abstand zu Bauteilen, Ausrüstungs- und Ausstattungselementen ≥ 50"
+    },
+    {
+      "object": "zugeordnete beschilderung",
+      "attribute": "höhe über off",
+      "operator": ">=",
+      "value": 120.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "zugeordnete Beschilderung: Höhe über OFF 120 – 140"
+    },
+    {
+      "object": "zugeordnete beschilderung",
+      "attribute": "höhe über off",
+      "operator": "<=",
+      "value": 140.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "zugeordnete Beschilderung: Höhe über OFF 120 – 140"
+    },
+    {
+      "object": "drücker",
+      "attribute": "höhe (drehachse) über off",
+      "operator": "==",
+      "value": 85.0,
+      "unit": "cm",
+      "condition": "grundsätzlich",
+      "source": "DIN 18040",
+      "description": "Drücker: Höhe Drehachse über OFF (Mitte Drückernuss) Das Achsmaß von Greifhöhen und Bedienhöhen beträgt grundsätzlich 85 cm über OFF."
+    },
+    {
+      "object": "drücker",
+      "attribute": "höhe (drehachse) über off",
+      "operator": ">=",
+      "value": 85.0,
+      "unit": "cm",
+      "condition": "im begründeten einzelfall",
+      "source": "DIN 18040",
+      "description": "Im begründeten Einzelfall sind andere Maße in einem Bereich von 85 cm bis 105 cm vertretbar."
+    },
+    {
+      "object": "drücker",
+      "attribute": "höhe (drehachse) über off",
+      "operator": "<=",
+      "value": 105.0,
+      "unit": "cm",
+      "condition": "im begründeten einzelfall",
+      "source": "DIN 18040",
+      "description": "Im begründeten Einzelfall sind andere Maße in einem Bereich von 85 cm bis 105 cm vertretbar."
+    },
+    {
+      "object": "griff",
+      "attribute": "höhe (achse) über off",
+      "operator": "==",
+      "value": 85.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Griff waagerecht: Höhe Achse über OFF 85"
+    },
+    {
+      "object": "griff",
+      "attribute": "greifhöhe über off",
+      "operator": "==",
+      "value": 85.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Griff senkrecht: Greifhöhe über OFF 85"
+    },
+    {
+      "object": "taster",
+      "attribute": "höhe (tastermitte) über off",
+      "operator": "==",
+      "value": 85.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Taster: Höhe (Tastermitte) über OFF 85"
+    },
+    {
+      "object": "taster",
+      "attribute": "abstand zu hauptschließkante",
+      "operator": ">=",
+      "value": 50.0,
+      "unit": "cm",
+      "condition": "bei seitlicher anfahrt",
+      "source": "DIN 18040",
+      "description": "Taster Drehflügeltür/Schiebetür bei seitlicher Anfahrt: Abstand zu Hauptschließkanten ≥ 50"
+    },
+    {
+      "object": "taster",
+      "attribute": "abstand öffnungsrichtung",
+      "operator": ">=",
+      "value": 250.0,
+      "unit": "cm",
+      "condition": "bei frontaler anfahrt",
+      "source": "DIN 18040",
+      "description": "Taster Drehflügeltür bei frontaler Anfahrt: Abstand Öffnungsrichtung ≥ 250"
+    },
+    {
+      "object": "taster",
+      "attribute": "abstand schließrichtung",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "bei frontaler anfahrt",
+      "source": "DIN 18040",
+      "description": "Taster Drehflügeltür bei frontaler Anfahrt: Abstand Schließrichtung ≥ 150"
+    },
+    {
+      "object": "taster",
+      "attribute": "abstand beidseitig",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "bei frontaler anfahrt",
+      "source": "DIN 18040",
+      "description": "Taster Schiebetür bei frontaler Anfahrt: Abstand beidseitig ≥ 150"
+    },
+    {
+      "object": "bewegungsfläche",
+      "attribute": "abstand zwischen beiden wänden",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "wenn die bewegungsfläche durch ein gegenüberliegendes bauteil, z. b. eine wand, begrenzt ist",
+      "source": "DIN 18040",
+      "description": "Wird die Bewegungsfläche, in die die Tür nicht schlägt (siehe Bild 4 unterer Teil und Bild 5), durch ein gegenüberliegendes Bauteil, z. B. eine Wand, begrenzt, muss der Abstand zwischen beiden Wänden mindestens 150 cm betragen, damit die mit der Durchfahrt verbundene Richtungsänderung möglich ist."
+    },
+    {
+      "object": "orientierungshilfe an tür",
+      "attribute": "höhe",
+      "operator": "==",
+      "value": 8.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "BEISPIEL Sicherheitsmarkierungen in Streifenform, mit einer durchschnittlichen Höhe von 8 cm"
+    },
+    {
+      "object": "orientierungshilfe an tür",
+      "attribute": "flächenanteil",
+      "operator": ">=",
+      "value": 50.0,
+      "unit": "%",
+      "condition": "bei einzelnen elementen",
+      "source": "DIN 18040",
+      "description": "einzelnen Elementen mit einem Flächenanteil von mindestens 50 % des Streifens."
+    },
+    {
+      "object": "treppe",
+      "attribute": "abstand",
+      "operator": ">=",
+      "value": 300.0,
+      "unit": "cm",
+      "condition": "wenn gegenüber von aufzugstüren unvermeidbar",
+      "source": "DIN 18040",
+      "description": "Sind sie dort unvermeidbar, muss ihr Abstand mindestens 300 cm betragen."
+    },
+    {
+      "object": "bewegungs- und wartefläche",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "vor den aufzugstüren",
+      "source": "DIN 18040",
+      "description": "Vor den Aufzugstüren ist eine Bewegungs- und Wartefläche von mindestens 150 cm × 150 cm zu berücksichtigen."
+    },
+    {
+      "object": "bewegungs- und wartefläche",
+      "attribute": "tiefe",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "vor den aufzugstüren",
+      "source": "DIN 18040",
+      "description": "Vor den Aufzugstüren ist eine Bewegungs- und Wartefläche von mindestens 150 cm × 150 cm zu berücksichtigen."
+    },
+    {
+      "object": "durchgang",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 90.0,
+      "unit": "cm",
+      "condition": "bei überlagerung der bewegungs- und wartefläche mit anderen verkehrsflächen",
+      "source": "DIN 18040",
+      "description": "Dies wird z. B. erreicht durch eine zusätzlich anzuordnende Durchgangsbreite von 90 cm."
+    },
+    {
+      "object": "aufzug",
+      "attribute": "typ",
+      "operator": ">=",
+      "value": 2.0,
+      "unit": null,
+      "condition": null,
+      "source": "DIN EN 81-70:2005-09, Tabelle 1",
+      "description": "Aufzüge müssen mindestens dem Typ 2 nach DIN EN 81-70:2005-09, Tabelle 1, entsprechen."
+    },
+    {
+      "object": "aufzug",
+      "attribute": "lichte zugangsbreite",
+      "operator": ">=",
+      "value": 90.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN EN 81-70:2005-09, Tabelle 1",
+      "description": "Die lichte Zugangsbreite muss mindestens 90 cm betragen."
+    },
+    {
+      "object": "treppenauge",
+      "attribute": "innendurchmesser",
+      "operator": ">=",
+      "value": 200.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Ab einem Innendurchmesser des Treppenauges von 200 cm sind auch gebogene Treppenläufe möglich."
+    },
+    {
+      "object": "setzstufe",
+      "attribute": "unterschneidung",
+      "operator": "<=",
+      "value": 2.0,
+      "unit": "cm",
+      "condition": "bei schrägen setzstufen",
+      "source": "DIN 18040",
+      "description": "Eine Unterschneidung bis 2 cm ist bei schrägen Setzstufen zulässig."
+    },
+    {
+      "object": "handlaufende",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 30.0,
+      "unit": "cm",
+      "condition": "am anfang und ende der treppenläufe (z. B. am treppenpodest)",
+      "source": "DIN 18040",
+      "description": "die Handlaufenden am Anfang und Ende der Treppenläufe (z. B. am Treppenpodest) noch mindestens 30 cm waagerecht weiter geführt werden."
+    },
+    {
+      "object": "setzstufe",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 1.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "auf Setzstufen beginnen sie an der Oberkante und sind mindestens 1 cm, vorzugsweise 2 cm, breit;"
+    },
+    {
+      "object": "setzstufe",
+      "attribute": "breite",
+      "operator": "==",
+      "value": 2.0,
+      "unit": "cm",
+      "condition": "vorzugsweise",
+      "source": "DIN 18040",
+      "description": "auf Setzstufen beginnen sie an der Oberkante und sind mindestens 1 cm, vorzugsweise 2 cm, breit;"
+    },
+    {
+      "object": "taktil erfassbares feld",
+      "attribute": "tiefe",
+      "operator": ">=",
+      "value": 60.0,
+      "unit": "cm",
+      "condition": "am austritt direkt hinter der obersten trittstufe",
+      "source": "DIN 18040",
+      "description": "Dazu sollte am Austritt direkt hinter der obersten Trittstufe ein taktil erfassbares Feld, z. B. mit unterschiedlichen Bodenstrukturen oder Bodenindikatoren angeordnet werden, das mindestens 60 cm tief und so breit wie die Treppe sein sollte."
+    },
+    {
+      "object": "taktil erfassbares feld",
+      "attribute": "tiefe",
+      "operator": ">=",
+      "value": 60.0,
+      "unit": "cm",
+      "condition": "am antritt direkt vor der untersten setzstufe",
+      "source": "DIN 18040",
+      "description": "Ein solches Feld sollte ebenso am Antritt direkt vor der untersten Setzstufe angeordnet werden, um die Auffindbarkeit für blinde Menschen zu erleichtern."
+    },
+    {
+      "object": "fahrtreppe",
+      "attribute": "steigungswinkel",
+      "operator": "<=",
+      "value": 30.0,
+      "unit": "°",
+      "condition": "vorzugsweise",
+      "source": "DIN 18040",
+      "description": "Steigungswinkel der Fahrtreppen vorzugsweise nicht mehr als 30° (entspricht 57,7 %);"
+    },
+    {
+      "object": "fahrtreppe",
+      "attribute": "steigung",
+      "operator": "<=",
+      "value": 57.7,
+      "unit": "%",
+      "condition": "vorzugsweise",
+      "source": "DIN 18040",
+      "description": "Steigungswinkel der Fahrtreppen vorzugsweise nicht mehr als 30° (entspricht 57,7 %);"
+    },
+    {
+      "object": "fahrsteig",
+      "attribute": "steigungswinkel",
+      "operator": "<=",
+      "value": 7.0,
+      "unit": "°",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Steigungswinkel der Fahrsteige nicht mehr als 7° (entspricht 12,3 %)."
+    },
+    {
+      "object": "fahrsteig",
+      "attribute": "neigung",
+      "operator": "<=",
+      "value": 12.3,
+      "unit": "%",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Steigungswinkel der Fahrsteige nicht mehr als 7° (entspricht 12,3 %)."
+    },
+    {
+      "object": "rampenlauf",
+      "attribute": "neigung",
+      "operator": "<=",
+      "value": 6.0,
+      "unit": "%",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Die Neigung von Rampenläufen darf maximal 6 % betragen; eine Querneigung ist unzulässig."
+    },
+    {
+      "object": "bewegungsfläche",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "am Anfang und am Ende der Rampe",
+      "source": "DIN 18040",
+      "description": "Am Anfang und am Ende der Rampe ist eine Bewegungsfläche von mindestens 150 cm × 150 cm anzuordnen."
+    },
+    {
+      "object": "bewegungsfläche",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "am Anfang und am Ende der Rampe",
+      "source": "DIN 18040",
+      "description": "Am Anfang und am Ende der Rampe ist eine Bewegungsfläche von mindestens 150 cm × 150 cm anzuordnen."
+    },
+    {
+      "object": "rampe",
+      "attribute": "nutzbare laufbreite",
+      "operator": ">=",
+      "value": 120.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Die nutzbare Laufbreite der Rampe muss mindestens 120 cm betragen."
+    },
+    {
+      "object": "rampenlauf",
+      "attribute": "länge",
+      "operator": "<=",
+      "value": 600.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "Die Länge der einzelnen Rampenläufe darf höchstens 600 cm betragen."
+    },
+    {
+      "object": "zwischenpodest",
+      "attribute": "nutzbare länge",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "bei längeren Rampen und bei Richtungsänderungen",
+      "source": "DIN 18040",
+      "description": "Bei längeren Rampen und bei Richtungsänderungen sind Zwischenpodeste mit einer nutzbaren Länge von mindestens 150 cm erforderlich."
+    },
+    {
+      "object": "rampenlauf",
+      "attribute": "höhe",
+      "operator": "==",
+      "value": 10.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "An Rampenläufen und -podesten sind beidseitig in einer Höhe von 10 cm Radabweiser anzubringen."
+    },
+    {
+      "object": "7",
+      "attribute": "seitlicher abstand",
+      "operator": ">=",
+      "value": 5.0,
+      "unit": "cm",
+      "condition": null,
+      "source": "DIN 18040",
+      "description": "⎯ einem lichten seitlichen Abstand von mindestens 5 cm zur Wand oder zu benachbarten Bauteilen;"
+    },
+    {
+      "object": "rollstuhlabstellplatz",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 180.0,
+      "unit": "cm",
+      "condition": "für den Wechsel des Rollstuhls",
+      "source": "DIN 18040",
+      "description": "Rollstuhlabstellplätze sind für den Wechsel des Rollstuhls ausreichend groß, wenn sie eine Bewegungsfläche\nvon mindestens 180 cm × 150 cm haben."
+    },
+    {
+      "object": "rollstuhlabstellplatz",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "für den Wechsel des Rollstuhls",
+      "source": "DIN 18040",
+      "description": "Rollstuhlabstellplätze sind für den Wechsel des Rollstuhls ausreichend groß, wenn sie eine Bewegungsfläche\nvon mindestens 180 cm × 150 cm haben."
+    },
+    {
+      "object": "bewegungsfläche",
+      "attribute": "länge",
+      "operator": ">=",
+      "value": 180.0,
+      "unit": "cm",
+      "condition": "vor den rollstuhlabstellplätzen",
+      "source": "DIN 18040",
+      "description": "Vor den Rollstuhlabstellplätzen ist eine weitere Bewegungsfläche\nvon mindestens 180 cm × 150 cm zu berücksichtigen, siehe Bild 9."
+    },
+    {
+      "object": "bewegungsfläche",
+      "attribute": "breite",
+      "operator": ">=",
+      "value": 150.0,
+      "unit": "cm",
+      "condition": "vor den rollstuhlabstellplätzen",
+      "source": "DIN 18040",
+      "description": "Vor den Rollstuhlabstellplätzen ist eine weitere Bewegungsfläche\nvon mindestens 180 cm × 150 cm zu berücksichtigen, siehe Bild 9."
+    }
+  ]
+}
